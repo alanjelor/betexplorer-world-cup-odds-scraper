@@ -1,0 +1,14 @@
+﻿check,value,status
+partidos_total,64,OK
+sin_fecha,0,OK
+sin_equipo_local,0,OK
+sin_equipo_visitante,0,OK
+sin_marcador_local,0,OK
+sin_marcador_visitante,0,OK
+sin_cuota_local,0,OK
+sin_cuota_empate,0,OK
+sin_cuota_visitante,0,OK
+sin_over_25,0,OK
+sin_under_25,0,OK
+sin_btts_yes,0,OK
+sin_btts_no,0,OK

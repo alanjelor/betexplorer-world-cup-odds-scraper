@@ -1,0 +1,32 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Local files
+*.log
+*.tmp
+.env
+
+# Large/raw outputs
+outputs/
+raw/
+html/
+data/raw/
+
+# Excel outputs
+*.xlsx
+*.xls
+
+# OS files
+.DS_Store
+Thumbs.db
